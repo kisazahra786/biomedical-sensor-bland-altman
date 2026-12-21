@@ -1,0 +1,4 @@
+measure,estimate,ci_lower,ci_upper
+Bias,2.03,1.49,2.56
+Upper limit of agreement,9.58,8.65,10.51
+Lower limit of agreement,-5.52,-6.45,-4.59
